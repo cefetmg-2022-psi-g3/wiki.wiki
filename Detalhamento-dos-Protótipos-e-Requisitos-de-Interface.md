@@ -5,7 +5,7 @@
 | 1 | Menu | Exibe qual a comida do dia | Caracteres alfanuméricos | Texto | Não se aplica |
 | 2 | Valor | Quantidade de dinheiro disponível | Caracteres numéricos | Racional | Não se aplica |
 | 3 | Alterar | Adiciona ou transfere o saldo do usuário | Caracteres numéricos | Racional | Valores negativos |
-| 4 | Remover | Reduz salário | Caracteres numérios | Racional | Valores positivos |
+| 4 | Remover | Reduz salário | Caracteres numéricos | Racional | Valores positivos |
 | 5 | Comentário | Espaço destinado à comentários | Caracteres alfanuméricos | Texto | Máximo 200 caracteres |
 # Comandos 
 
