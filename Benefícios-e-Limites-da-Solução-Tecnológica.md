@@ -1,6 +1,10 @@
 ## Benefícios da Solução Tecnológica para o Usuário Final
 
-* Com o uso da tecnologia desenvolvida, o usuário final contará com o cardapio de ambos os restaurantes dos campus I e II.
+| # | Beneficio |
+| --- | ------------- |
+| 1 | Facilitar a visualização dos cardápios |
+| 2 | Facilitar a organização quanto ao saldo |
+| 3 | Ajudar a melhorar a comida à partir da avaliação |
 
 ## Limites da Solução Tecnológica 
 
