@@ -1,7 +1,7 @@
 # Interface de usuário Página Inicial
 
-##Leiaute sugerido
-!(https://github.com/cefetmg-2022-psi-g3/wiki/blob/main/Untitled%20(1).pdf)
+## Leiaute sugerido
+![](https://github.com/cefetmg-2022-psi-g3/wiki/blob/main/BandAPP-1.png)
 
 # Campos
 
@@ -26,3 +26,11 @@
 | 8 | cardAnterior | Exibe cardápio do dia anterior | Usuário estar logado |
 | 9 | cardPróximo | Exibe cardápio do próximo dia | Usuário estar logado |
 | 10 | Enviar | Envia o comentário do usuário | Campo comentário não ultrapassar 200 caracteres |
+
+## Leiaute Sugerido 
+![](https://github.com/cefetmg-2022-psi-g3/wiki/blob/main/Untitled%20(2)-1.png)
+
+
+
+## Leiaute Sugerido
+![](https://github.com/cefetmg-2022-psi-g3/wiki/blob/main/Untitled%20(1)-1.png)
