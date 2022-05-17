@@ -1,7 +1,7 @@
 # Interface de usuário Página Inicial
 
 ## Leiaute sugerido
-![](https://github.com/cefetmg-2022-psi-g3/wiki/blob/main/BandAPP-1.png)
+<img src=https://github.com/cefetmg-2022-psi-g3/wiki/blob/main/BandAPP-1.png width="300px">
 
 # Campos
 
@@ -24,8 +24,8 @@
 
 # Interface de usuário Página de Avaliação
 
-## Leiaute Sugerido 
-![](https://github.com/cefetmg-2022-psi-g3/wiki/blob/main/Untitled%20(2)-1.png)
+## Leiaute Sugerido
+<img src=https://github.com/cefetmg-2022-psi-g3/wiki/blob/main/Untitled%20(2)-1.png width="300px">
 
 # Campos
 
@@ -46,7 +46,7 @@
 # Interface de usuário Página do Cardápio
 
 ## Leiaute Sugerido
-![](https://github.com/cefetmg-2022-psi-g3/wiki/blob/main/Untitled%20(1)-1.png)
+<img src=https://github.com/cefetmg-2022-psi-g3/wiki/blob/main/Untitled%20(1)-1.png width="300px">
 
 # Campos
 
