@@ -7,8 +7,8 @@
 
 | # | Código e Nome | Descrição |
 | - | ------------- | --------- |
-| 1 | Modificar Saldo | Modifica o Saldo |
-| 2 |               |           |
+| 1 | CSU01 - Modificar Saldo | Modifica o Saldo |
+| 2 | CSU02 - Cadastrar Conta | Cadastra a conta de um novo usuário |
 
 ## Detalhamento Essencial do Casos de uso *Modificar Saldo*
 > Precondições:
@@ -25,3 +25,17 @@
 > Extensões:
 >* 2a - O usuário não está logado, o sistema vai pedir para criar/logar em uma conta;
 >* 4a - O usuário digita valores negativos, o sistema pede um valor valido.
+
+## Detalhamento Essencial do Casos de uso *Cadastrar Conta*
+> Precondições:
+>* Possuir o aplicativo instalado 
+
+> Fluxo Normal:
+>* 1 - O usuário abre o aplicativo;
+>* 2 - O usuário acessa a tela de cadastro;
+>* 3 - O usuário insere as informações necessárias;
+>* 4 - O sistema efetua o cadastro.
+
+> Extensões:
+>* 3a - Informações incoerentes ou incorretas, solicitar novas informações;
+>* 4a - O usuário já possui uma conta, solicitar o login.
