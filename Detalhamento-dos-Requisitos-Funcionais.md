@@ -25,7 +25,7 @@
 
 > Extensões:
 >* 2a - O usuário não está logado, o sistema vai pedir para criar/logar em uma conta;
->* 4a - O usuário digita valores negativos, o sistema pede um valor valido.
+>* 4a - O usuário digita valores negativos, o sistema pede um valor válido.
 
 ## Detalhamento Essencial do Casos de uso *Cadastrar Conta*
 > Precondições:
