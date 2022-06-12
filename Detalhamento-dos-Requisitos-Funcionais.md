@@ -9,6 +9,7 @@
 | - | ------------- | --------- |
 | 1 | CSU01 - Modificar Saldo | Modifica o Saldo |
 | 2 | CSU02 - Cadastrar Conta | Cadastra a conta de um novo usuário |
+| 3 | CSU03 - Ver Cardápio | Mostra os cardápios dos campus de BH |
 
 ## Detalhamento Essencial do Casos de uso *Modificar Saldo*
 > Precondições:
