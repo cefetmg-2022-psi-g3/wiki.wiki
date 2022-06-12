@@ -39,3 +39,17 @@
 > Extensões:
 >* 3a - Informações incoerentes ou incorretas, solicitar novas informações;
 >* 4a - O usuário já possui uma conta, solicitar o login.
+
+## Detalhamento Essencial do Casos de uso *Ver Cardápio*
+> Precondições:
+>* Possuir o aplicativo instalado 
+
+> Fluxo Normal:
+>* 1 - O usuário abre o aplicativo;
+>* 2 - O usuário acessa a tela inicial;
+>* 3 - O usuário interage com o botão de “Ver Cardápio”;
+>* 4 - O sistema mostra os cardápios dos campus de BH.
+
+> Extensões:
+>* 2a - O usuário não está logado, o sistema vai pedir para criar/logar
+em uma conta;
