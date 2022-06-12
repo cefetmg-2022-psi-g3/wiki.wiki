@@ -1,8 +1,14 @@
 # Detalhamento dos Requisitos Funcionais
 
 ## Diagrama de Casos de Uso (Diagrama de Contexto)
+> Adicionar imagens dos diagramas neste espaço.
 
 ## Descrição em Alto Nível dos Casos de Uso
+
+| # | Código e Nome | Descrição |
+| - | ------------- | --------- |
+| 1 | Modificar Saldo | Modifica o Saldo |
+| 2 |               |           |
 
 ## Detalhamento Essencial do Casos de uso *Modificar Saldo*
 > Precondições:
