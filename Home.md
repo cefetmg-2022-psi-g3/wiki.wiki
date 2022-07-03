@@ -31,3 +31,6 @@ Este projeto facilitará a visualização e comparação dos cardápios de ambos
 * [Detalhamento dos Protótipos e Requisitos de Interface](https://github.com/cefetmg-2022-psi-g3/wiki/wiki/Detalhamento-dos-Prot%C3%B3tipos-e-Requisitos-de-Interface)
 * [Detalhamento dos Requisitos Funcionais](https://github.com/cefetmg-2022-psi-g3/wiki/wiki/Detalhamento-dos-Requisitos-Funcionais)
 * [Detalhamento dos Requisitos Não-Funcionais](https://github.com/cefetmg-2022-psi-g3/wiki/wiki/Detalhamento-dos-Requisitos-N%C3%A3o-Funcionais)
+
+# Projeto Detalhado
+* [Classes de Projeto do Sistema]()
