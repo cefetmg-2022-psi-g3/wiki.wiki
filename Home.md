@@ -33,4 +33,4 @@ Este projeto facilitará a visualização e comparação dos cardápios de ambos
 * [Detalhamento dos Requisitos Não-Funcionais](https://github.com/cefetmg-2022-psi-g3/wiki/wiki/Detalhamento-dos-Requisitos-N%C3%A3o-Funcionais)
 
 # Projeto Detalhado
-* [Classes de Projeto do Sistema]()
+* [Classes de Projeto do Sistema](https://github.com/cefetmg-2022-psi-g3/wiki/wiki/Classes-de-Projeto-do-Sistema)
