@@ -1,1 +1,1 @@
-<img src="DiagramaDeClasses.drawio.png" width="900"/>
+![](https://github.com/cefetmg-2022-psi-g3/wiki/blob/main/DiagramaDeClasses.png?raw=true)
