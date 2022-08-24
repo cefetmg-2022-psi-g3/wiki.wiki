@@ -1,0 +1,1 @@
+![Diagrama de Sequencia](https://github.com/cefetmg-2022-psi-g3/wiki/blob/main/Captura%20de%20tela%20de%202022-08-17%2014-27-29.png?raw=true)
