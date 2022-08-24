@@ -34,3 +34,4 @@ Este projeto facilitará a visualização e comparação dos cardápios de ambos
 
 # Projeto Detalhado
 * [Classes de Projeto do Sistema](https://github.com/cefetmg-2022-psi-g3/wiki/wiki/Classes-de-Projeto-do-Sistema)
+* [Diagramas de Sequência do Sistema]()
