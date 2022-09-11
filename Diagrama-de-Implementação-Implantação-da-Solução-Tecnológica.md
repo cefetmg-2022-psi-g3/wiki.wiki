@@ -1,1 +1,1 @@
-Diagrama de Implementação/Implantação da Solução Tecnológica
+![Diagrama](https://github.com/cefetmg-2022-psi-g3/wiki/blob/main/Captura%20de%20tela%20de%202022-08-31%2014-36-26.png)
